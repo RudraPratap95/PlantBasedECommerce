@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "in.onlinenursery.www.twa",
+    "sha256_cert_fingerprints": [
+      "23:36:03:30:6F:46:45:74:BB:EF:7A:E1:60:86:78:AF:33:8C:40:EA:01:FD:6E:E4:DD:71:59:21:F5:5F:FD:23"
+    ]
+  }
+}]

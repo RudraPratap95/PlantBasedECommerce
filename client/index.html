@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- Performance: preconnect to external origins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://res.cloudinary.com" />
+
+  <!-- Critical font: Inter — preload then load (eliminates FCP delay) -->
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" />
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Favicon & Icons -->
+  <link rel="icon" type="image/png" href="/icon-192x192.png" />
+  <link rel="apple-touch-icon" href="/icon-192x192.png" />
+
+  <!-- Theme Color (Android Chrome toolbar) -->
+  <meta name="theme-color" content="#22c55e" />
+
+  <!-- Viewport -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- SEO -->
+  <meta name="description"
+    content="Buy quality plants, seeds, and gardening supplies online. Shop at Online Nursery for the best plants delivered to your door." />
+
+  <!-- iOS PWA Meta Tags (Apple) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Nursery" />
+
+  <!-- Android / General -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="Online Nursery" />
+
+  <!-- Microsoft Tiles -->
+  <meta name="msapplication-TileColor" content="#22c55e" />
+  <meta name="msapplication-tap-highlight" content="no" />
+
+  <title>Online Nursery - Buy Plants Online</title>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
